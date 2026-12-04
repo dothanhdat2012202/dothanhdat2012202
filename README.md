@@ -42,7 +42,7 @@ Mình là **Đạt**, lập trình viên full-stack tại **Hà Nội**. Mình t
 ### 📊 Hoạt động
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dothanhdat2012202&bg_color=0d1117&color=2c9fd6&line=2c5364&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=dothanhdat2012202&theme=tokyonight&hide_border=true&locale=vi" width="70%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
