@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#020617"/><stop offset="0.3" stop-color="#065f46"/>
+      <stop offset="0.7" stop-color="#0c4a6e"/><stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#6ee7b7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect x="0" y="10" width="1200" height="4" rx="2" fill="url(#base)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-300 0;1200 0" dur="3.5s" repeatCount="indefinite"/>
+    <rect x="0" y="8" width="300" height="8" rx="4" fill="url(#shine)" filter="url(#g)"/>
+    <rect x="0" y="10" width="300" height="4" rx="2" fill="url(#shine)"/>
+  </g>
+  <text x="600" y="18" text-anchor="middle" font-size="16">🎋</text>
+</svg>
