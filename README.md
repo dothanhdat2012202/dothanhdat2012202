@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/📍_HÀ_NỘI-VIỆT_NAM-047857?style=for-the-badge&labelColor=020617" />
 </p>
 <p>
-  <img src="https://komarev.com/ghpvc/?username=dothanhdat2012202&style=for-the-badge&color=10b981&label=%F0%9F%91%80+L%C6%AF%E1%BB%A2T+GH%C3%89+TH%C4%82M" />
+  <img src="https://komarev.com/ghpvc/?username=dothanhdat2012202&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/github/followers/dothanhdat2012202?style=for-the-badge&logo=github&color=0c4a6e&labelColor=020617&label=FOLLOWERS" />
   <img src="https://img.shields.io/badge/STATUS-ĐANG_BUILD_🔥-34d399?style=for-the-badge&labelColor=064e3b" />
 </p>
